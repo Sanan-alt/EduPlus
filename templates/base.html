@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}EduPulse{% endblock %}</title>
+<link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+</head>
+<body>
+<nav>
+  <a class="brand" href="{{url_for('main.home')}}">
+    <img src="{{url_for('static',filename='assets/edupulse-logo.png')}}" alt="EduPulse logo">
+    <span>EduPulse</span>
+  </a>
+  {% if session.get('user') %}
+    <a href="{{url_for('main.dashboard')}}">Dashboard</a>
+    {% if session['user']['role'] in ['Admin','Faculty'] %}
+      <a href="{{url_for('main.students_page')}}">Students</a>
+      <a href="{{url_for('main.attendance_page')}}">Attendance</a>
+      <a href="{{url_for('main.marks_page')}}">Marks</a>
+      <a href="{{url_for('main.import_data')}}">Import</a>
+    {% endif %}
+    {% if session['user']['role']=='Admin' %}<a href="{{url_for('main.manage')}}">Admin</a>{% endif %}
+    <a href="{{url_for('main.feedback')}}">Feedback</a>
+    <a href="{{url_for('main.logout')}}">Logout</a>
+    <span class="role">{{session['user']['role']}}</span>
+  {% else %}
+    <a href="{{url_for('main.login_page')}}">Login</a>
+  {% endif %}
+</nav>
+<main>
+  {% with msgs=get_flashed_messages(with_categories=true) %}
+    {% for cat,msg in msgs %}<div class="alert {{cat}}">{{msg}}</div>{% endfor %}
+  {% endwith %}
+  {% block content %}{% endblock %}
+</main>
+<footer><strong>EduPulse</strong><span>Track Progress. Predict Success.</span></footer>
+</body>
+</html>

@@ -1,0 +1,23 @@
+*{box-sizing:border-box}body{margin:0;background:#f5f3ed;color:#202124;font:15px/1.55 Arial,sans-serif}nav{display:flex;gap:18px;align-items:center;padding:15px 5%;background:#25205d;color:white;position:sticky;top:0;z-index:5}nav a{color:white;text-decoration:none}.brand{font-weight:800;font-size:21px;margin-right:auto}.role{background:#facc15;color:#1f1b4d;padding:5px 10px;border-radius:999px;font-weight:700}main{max-width:1200px;margin:0 auto;padding:38px 20px;min-height:calc(100vh - 130px)}h1{font-size:38px;color:#25205d;margin:10px 0 18px}h2{color:#25205d}.hero{display:grid;grid-template-columns:1.4fr .8fr;gap:35px;align-items:center;padding:50px 0}.hero h1 span{display:block;color:#d69e00}.hero p{font-size:18px;max-width:720px}.hero-card,.card,article{background:white;border:1px solid #ddd9ca;border-radius:16px;padding:22px;box-shadow:0 8px 25px #0000000a}.hero-card{background:#25205d;color:white}.hero-card b{color:#facc15}.grid3,.stats,.charts,.two{display:grid;gap:18px}.grid3{grid-template-columns:repeat(3,1fr)}.stats{grid-template-columns:repeat(4,1fr);margin:25px 0}.stats>div{background:white;border:1px solid #ddd9ca;border-radius:14px;padding:20px}.stats b{display:block;font-size:30px;color:#25205d}.stats small{color:#666}.charts{grid-template-columns:repeat(2,1fr);margin:22px 0}.charts img{width:100%;background:white;border:1px solid #ddd9ca;border-radius:14px}.two{grid-template-columns:1fr 1fr;margin-bottom:20px}.formgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;margin-bottom:20px}label{display:block;font-weight:700;margin:10px 0}input,select,textarea{width:100%;padding:11px;margin-top:6px;border:1px solid #cfcab9;border-radius:9px;font:inherit}.btn{display:inline-block;background:#facc15;color:#201b48;border:0;border-radius:9px;padding:11px 17px;font-weight:800;text-decoration:none;cursor:pointer}.secondary{background:#25205d;color:white}.dangerbtn{border:0;background:#fee2e2;color:#991b1b;border-radius:7px;padding:7px;cursor:pointer}.pill{font-size:12px;letter-spacing:2px;font-weight:800;color:#786000}.head{display:flex;justify-content:space-between;align-items:center}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse}th,td{padding:11px;border-bottom:1px solid #e5e1d6;text-align:left;white-space:nowrap}.risk{font-weight:800;padding:5px 9px;border-radius:999px;background:#eee}.at-risk{background:#fee2e2;color:#991b1b}.average{background:#fef3c7;color:#92400e}.good{background:#dcfce7;color:#166534}.login{max-width:900px;margin:50px auto;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.alert{padding:12px 16px;border-radius:9px;margin-bottom:15px;background:#eee}.success{background:#dcfce7}.danger{background:#fee2e2}.warning{background:#fef3c7}.feedback{margin:10px 0}.feedback p{margin:5px 0}footer{text-align:center;padding:25px;color:#777;border-top:1px solid #ddd9ca}@media(max-width:800px){.hero,.login,.two,.charts,.grid3,.stats,.formgrid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}nav{flex-wrap:wrap}.brand{margin-right:0}h1{font-size:30px}}
+
+/* EduPulse branding */
+:root{--ep-purple:#5147d8;--ep-purple-dark:#29236f;--ep-cyan:#35e6cf;--ep-cyan-dark:#16b9aa;--ep-bg:#f6f7fb;--ep-border:#e4e5ef}
+body{background:var(--ep-bg)}
+nav{background:var(--ep-purple-dark);box-shadow:0 4px 18px #29236f22}
+.brand{display:flex;align-items:center;gap:9px}
+.brand img{width:38px;height:38px;object-fit:cover;border-radius:8px}
+.brand span{font-size:22px;font-weight:800;letter-spacing:-.5px}
+.hero-logo-card{display:flex;align-items:center;justify-content:center;background:var(--ep-purple);border-radius:22px;padding:18px;box-shadow:0 18px 45px #5147d833;overflow:hidden}
+.hero-logo-card img{display:block;width:100%;max-width:420px;border-radius:14px}
+.btn{background:var(--ep-cyan);color:#102c2a;box-shadow:0 8px 20px #35e6cf44}
+h1{color:var(--ep-purple-dark)}
+h2{color:var(--ep-purple-dark)}
+.hero h1 span{color:var(--ep-cyan-dark)}
+.pill{color:var(--ep-purple)}
+.stats>div,.hero-card,.card,article{border-color:var(--ep-border)}
+.hero-card{background:var(--ep-purple-dark)}
+.role{background:var(--ep-cyan);color:#153532}
+.login-logo{width:min(100%,330px);margin-top:22px;border-radius:16px;box-shadow:0 14px 35px #5147d822}
+footer{display:flex;justify-content:center;gap:8px;align-items:center;background:white;color:#777}
+footer strong{color:var(--ep-purple-dark)}
+footer span{color:#888}

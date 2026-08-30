@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block title %}EduPulse — Home{% endblock %}
+{% block content %}
+<section class="hero">
+  <div>
+    <span class="pill">EDUCATIONAL PERFORMANCE PLATFORM</span>
+    <h1>Track progress. <span>Predict success.</span></h1>
+    <p>EduPulse helps institutions monitor attendance, marks and assignments, understand student progress, and identify students who may need support early.</p>
+    <a class="btn" href="{{url_for('main.login_page')}}">Open EduPulse →</a>
+  </div>
+  <div class="hero-logo-card">
+    <img src="{{url_for('static',filename='assets/edupulse-logo.png')}}" alt="EduPulse — Track Progress. Predict Success.">
+  </div>
+</section>
+<section class="grid3">
+  <article><h3>📊 Performance</h3><p>Clear attendance, marks and progress insights.</p></article>
+  <article><h3>⚠️ Early Support</h3><p>Spot students who may need attention before problems grow.</p></article>
+  <article><h3>🔐 Role Based</h3><p>Focused experiences for Students, Faculty and Admin.</p></article>
+</section>
+{% endblock %}

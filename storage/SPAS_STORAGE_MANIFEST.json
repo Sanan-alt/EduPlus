@@ -1,0 +1,15 @@
+{
+  "format": "SPAS_OFFLINE_STORAGE_V1",
+  "token": "nHtIqekpJFTI",
+  "files": {
+    "students": "SPAS_STUDENTS_nHtIqekpJFTI.json",
+    "faculty": "SPAS_FACULTY_nHtIqekpJFTI.json",
+    "subjects": "SPAS_SUBJECTS_nHtIqekpJFTI.json",
+    "departments": "SPAS_DEPARTMENTS_nHtIqekpJFTI.json",
+    "admins": "SPAS_ADMINS_nHtIqekpJFTI.json",
+    "attendance": "SPAS_ATTENDANCE_nHtIqekpJFTI.json",
+    "marks": "SPAS_MARKS_nHtIqekpJFTI.json",
+    "feedback": "SPAS_FEEDBACK_nHtIqekpJFTI.json"
+  },
+  "logs": "SPAS_LOGS_nHtIqekpJFTI.docx"
+}

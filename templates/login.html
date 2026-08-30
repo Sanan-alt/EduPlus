@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block title %}EduPulse — Login{% endblock %}
+{% block content %}
+<div class="login">
+  <div>
+    <span class="pill">SECURE ACCESS</span>
+    <h1>Welcome to EduPulse</h1>
+    <p>Sign in to continue to your academic dashboard.</p>
+    <img class="login-logo" src="{{url_for('static',filename='assets/edupulse-logo.png')}}" alt="EduPulse logo">
+  </div>
+  <form method="post" class="card">
+    <label>Role<select name="role"><option>Student</option><option>Faculty</option><option>Admin</option></select></label>
+    <label>Username / Roll Number / Faculty Name<input name="identifier" required></label>
+    <label>Password<input type="password" name="password" required></label>
+    <button class="btn">Sign in</button>
+    <small>Use your EduPulse account credentials.</small>
+  </form>
+</div>
+{% endblock %}
